@@ -1,0 +1,10 @@
+{
+  "name": "com.posecapture.webcaminput",
+  "version": "1.0.0",
+  "displayName": "Reusable Webcam Input",
+  "description": "Webcam capture, preview mapping, and generic normalized-coordinate overlays, decoupled from any specific detector.",
+  "unity": "6000.5",
+  "dependencies": {
+    "com.unity.ugui": "2.5.0"
+  }
+}
